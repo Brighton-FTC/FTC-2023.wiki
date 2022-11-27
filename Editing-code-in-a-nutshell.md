@@ -1,5 +1,88 @@
 ## 🥜 Editing code: in a nutshell
-[TODO]
-* Library structure
-* Docs description
-* How to test
+### What's what in the code
+| 1. Click the bar above the files and select "Android" | 2. Please see the following diagram for the useful code files we can edit. They will be commented with documentation.|
+|---|---|
+|![image](https://user-images.githubusercontent.com/69071853/204123586-8e7614a9-061e-4597-99fb-72423200e0f2.png)|![image](https://user-images.githubusercontent.com/69071853/204123749-999096f7-cb68-4940-b73b-28166f510d94.png)|
+
+3. There are also external libraries not visible in this view. To show one, `Ctrl+Click` a reference to it in the code.
+
+* `com.arcrobotics.ftclib` FTCLib - our main library for hardware, etc. [[Docs](https://docs.ftclib.org/ftclib/)] [[Reference](https://javadoc.io/doc/com.arcrobotics/ftclib/latest/index.html)]
+* `com.qualcomm.robotcore.hardware` Hardware - Use FTCLib instead of these if you can. [[Reference](https://ftctechnh.github.io/ftc_app/doc/javadoc/com/qualcomm/robotcore/hardware/package-summary.html)]
+
+### Creating an OpMode
+> :warning: Our method of creating an OpMode with our libraries is slightly different to the vanilla methods. Please be careful when looking at other documentation.
+1. *Either:*
+
+a) Right-click the file and copy your OpMode from the `external.samples` folder, then paste it in our `opModes` folder (see above). Rename it (using `CamelCaseWhereWordsAreJoinedLikeThis`), click "OK", then comment out the `@Disabled` line (`Ctrl+/`)
+
+|1|2|3|
+|---|---|---|
+|![image](https://user-images.githubusercontent.com/69071853/204124082-94399b45-e81c-4a8f-afb2-f1db4b0f588a.png)|![image](https://user-images.githubusercontent.com/69071853/204124128-bcb2bee5-4858-44ce-9589-d36d63ef9aaa.png)|![image](https://user-images.githubusercontent.com/69071853/204124167-34c06984-7dae-434c-9cfc-c95b011c54eb.png)|
+
+*or:*
+
+b) Right-click our `opModes` folder, create a new Java class, give it a name, and paste one of the templates below into the file. Click the first `package` line where an error may appear and then `Alt+Enter` and `Enter`, to fix it if necessary. Then, replace "\<ClassName\>" with the name you just used for the class. 
+
+|1|2|3|
+|---|---|---|
+|![image](https://user-images.githubusercontent.com/69071853/204124264-751c3318-259f-4c0e-a218-6401ebf2b8f2.png)|![image](https://user-images.githubusercontent.com/69071853/204124491-fea7522d-9091-4495-be31-53f6f4a8efa0.png)|![image](https://user-images.githubusercontent.com/69071853/204124541-4904ab6e-31b5-476e-ae13-5ad02f993f9d.png)|
+
+#### Driver-Controlled
+```java
+package org.firstinspires.ftc.teamcode.opModes;
+
+import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
+
+import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.TeleOpModeBase;
+
+@TeleOp(name="<OpMode name>", group="<OpMode group name>")
+public class <ClassName> extends TeleOpModeBase {
+    // Declare class members here
+
+    @Override
+    public void setup() {
+        // Code to run once after `INIT` is pressed
+    }
+
+    @Override
+    public void every_tick() {
+        // Code to run in a loop after `PLAY` is pressed
+    }
+}
+```
+#### Autonomous
+```java
+package org.firstinspires.ftc.teamcode.opModes;
+
+import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
+
+import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.AutonomousModeBase;
+
+@TeleOp(name="<OpMode name>", group="<OpMode group name>")
+public class <ClassName> extends AutonomousModeBase {
+    // Declare class members here
+
+    @Override
+    public void run() {
+        // Code to run once the OpMode starts
+    }
+}
+```
+
+2. You're now ready to use the OpMode! Here are some vital classes from our library:
+* `Inputs.gamepad1` and `Inputs.gamepad2` - the [GamepadEx](https://docs.ftclib.org/ftclib/features/gamepad-extensions#gamepadex) classes for getting inputs from the driver. Please use gamepad1 most of the time. (Only works in Driver-Controlled)
+* `TelemetryContainer.getTelemetry()` - returns a [Telemetry](http://ftctechnh.github.io/ftc_app/doc/javadoc/org/firstinspires/ftc/robotcore/external/Telemetry.html) object used to print messages to the driver.
+* `HardwareMapContainer.getMap()` - returns a [HardwareMap](https://ftctechnh.github.io/ftc_app/doc/javadoc/com/qualcomm/robotcore/hardware/HardwareMap.html) needed in some situations, e.g. with FTCLib.
+* `HardwareMapContainer.motor0` through to `HardwareMapContainer.motor3` - returns a [Motor](https://docs.ftclib.org/ftclib/features/hardware/motors) plugged into the port indicated by the number.
+* `HardwareMapContainer.servo0` through to `HardwareMapContainer.servo3` - returns a [Servo](http://ftctechnh.github.io/ftc_app/doc/javadoc/com/qualcomm/robotcore/hardware/Servo.html) plugged into the port indicated by the number.
+
+### Testing Code
+1. Anywhere, when not connected to the robot, click "Build" to check that the code can compile.
+
+|1 - Build the project|2 - View the logs|
+|---|---|
+|![image](https://user-images.githubusercontent.com/69071853/204124873-1c2ea75e-f9a6-4b9a-bdd1-50e525ccccd2.png)|![image](https://user-images.githubusercontent.com/69071853/204124885-063de5b4-6c07-45bb-969b-514919b44e49.png)|
+
+2. [Install the code onto the robot as shown here](https://github.com/Brighton-FTC/FTC-2023/wiki/Running-Code-on-a-Robot).
+
+### Finally, please make sure you [save and upload your changes.](https://github.com/Brighton-FTC/FTC-2023/wiki/Saving-and-Uploading-Code)
