@@ -35,6 +35,20 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
 import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.TeleOpModeBase;
 
+/**
+ * Description: [Fill in]
+ * Hardware:
+ *  [motor0] Left Drive Motor
+ *  [motor1] Unused
+ *  [motor2] Unused
+ *  [motor3] Unused
+ *  [servo0] Unused
+ *  [servo1] Unused
+ *  [servo2] Unused
+ *  [servo3] Unused
+ * Controls:
+ *  [Button] Function
+ */
 @TeleOp(name="<OpMode name>", group="<OpMode group name>")
 public class <ClassName> extends TeleOpModeBase {
     // Declare class members here
@@ -58,6 +72,18 @@ import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
 
 import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.AutonomousModeBase;
 
+/**
+ * Description: [Fill in]
+ * Hardware:
+ *  [motor0] Left Drive Motor
+ *  [motor1] Unused
+ *  [motor2] Unused
+ *  [motor3] Unused
+ *  [servo0] Unused
+ *  [servo1] Unused
+ *  [servo2] Unused
+ *  [servo3] Unused
+ */
 @TeleOp(name="<OpMode name>", group="<OpMode group name>")
 public class <ClassName> extends AutonomousModeBase {
     // Declare class members here
