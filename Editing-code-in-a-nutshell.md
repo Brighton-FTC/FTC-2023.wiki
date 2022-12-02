@@ -38,7 +38,7 @@ import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.TeleOpModeB
 /**
  * Description: [Fill in]
  * Hardware:
- *  [motor0] Left Drive Motor
+ *  [motor0] Unused
  *  [motor1] Unused
  *  [motor2] Unused
  *  [motor3] Unused
@@ -75,7 +75,7 @@ import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.AutonomousM
 /**
  * Description: [Fill in]
  * Hardware:
- *  [motor0] Left Drive Motor
+ *  [motor0] Unused
  *  [motor1] Unused
  *  [motor2] Unused
  *  [motor3] Unused
