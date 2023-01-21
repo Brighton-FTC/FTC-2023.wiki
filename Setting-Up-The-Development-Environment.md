@@ -16,8 +16,11 @@
       * In the address box, select all and `Ctrl+V`. This pastes the path of the project folder you created.
       * Click "Clone".
       * ![image](https://user-images.githubusercontent.com/69071853/200111214-b46401a5-c88a-465b-a386-94ef091b9565.png)
-      * Select "For my own purposes" if you need to, then continue.
+      * Select "For my own purposes" if it this shows up, then continue.
       * ![image](https://user-images.githubusercontent.com/69071853/200111260-f3630312-dd26-484f-9c57-5480f72198cf.png)
+      * You will need to navigate to your own branch, named `workspace<YOUR GITHUB USERNAME>`.
+      > ⚠️ This is important because it means we can keep versions that are tested and those that are not separate. It also prevents your changes from interrupting others'.
+      * ![image](https://user-images.githubusercontent.com/69071853/213864034-95f80689-eff5-4b82-aca6-352d4028c396.png)
   * Open Android Studio, File>Close Project if necessary, then:
     * Click "Open" in the landing screen
     * Click "Show path"
