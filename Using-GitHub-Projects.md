@@ -1,6 +1,8 @@
 # ☑️ Using GitHub Projects
 > We use GitHub Projects ([GitHub's description](https://docs.github.com/en/issues/planning-and-tracking-with-projects/learning-about-projects/about-projects); [our project](https://github.com/orgs/Brighton-FTC/projects/2)) to organise programming tasks. Here's how to use it for the FTC:
 
+* [🎥 Alternatively, please see this video. (It also includes branches and merging.)](https://brightoncollege.sharepoint.com/:v:/r/sites/RoboticsClub479/Shared%20Documents/Programmers%20General/Electronics%20and%20coding%20presentations/04_GitHubProjectsAndPullRequests.mp4?csf=1&web=1&e=3RqJaq)
+
 ## Creating a task
 1. Click the `+` button to create a task
 
