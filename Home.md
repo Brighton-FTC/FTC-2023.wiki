@@ -15,3 +15,4 @@
 ### 3. [💾 Saving and Uploading Code](https://github.com/Brighton-FTC/FTC-2023/wiki/Saving-and-Uploading-Code)
 ## Organisation
 ### 1. [☑️ Using GitHub Projects](https://github.com/Brighton-FTC/FTC-2023/wiki/Using-GitHub-Projects)
+### 2. [🌳 Merging Code to the `master` branch (with pull requests)](https://github.com/Brighton-FTC/FTC-2023/wiki/Merging-Code-to-the-Master-Branch)
