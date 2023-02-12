@@ -84,13 +84,24 @@ import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.AutonomousM
  *  [servo2] Unused
  *  [servo3] Unused
  */
-@TeleOp(name="<OpMode name>", group="<OpMode group name>")
+@Autonomous(name="<OpMode name>", group="<OpMode group name>")
 public class <ClassName> extends AutonomousModeBase {
     // Declare class members here
+    private ElapsedTime runtime = new ElapsedTime();
+
 
     @Override
     public void run() {
-        // Code to run once the OpMode starts
+        // Code to run once INIT is pressed
+        waitForStart();
+        // Code to run once PLAY is pressed
+        runtime.reset();
+        // Run until the driver presses STOP
+        while (opModeIsActive()) {
+            // Code to run in a loop
+            telemetry.addData("Status", "Run Time: " + runtime.toString());
+            telemetry.update();
+        }
     }
 }
 ```
