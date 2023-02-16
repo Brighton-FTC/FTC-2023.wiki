@@ -1,4 +1,12 @@
 ## 🥜 Editing code: in a nutshell
+
+|Table of Contents|
+|-|
+|[What's what in the code](#whats-what-in-the-code)|
+|[Creating an OpMode](#creating-an-opmode)|
+|[OpMode Examples](#opmode-examples)|
+|[Testing Code](#testing-code)|
+
 ### What's what in the code
 | 1. Click the bar above the files and select "Android" | 2. Please see the following diagram for the useful code files we can edit. They will be commented with documentation.|
 |---|---|
@@ -27,7 +35,13 @@ b) Right-click our `opModes` folder, create a new Java class, give it a name, an
 |---|---|---|
 |![image](https://user-images.githubusercontent.com/69071853/204124264-751c3318-259f-4c0e-a218-6401ebf2b8f2.png)|![image](https://user-images.githubusercontent.com/69071853/204124491-fea7522d-9091-4495-be31-53f6f4a8efa0.png)|![image](https://user-images.githubusercontent.com/69071853/204124541-4904ab6e-31b5-476e-ae13-5ad02f993f9d.png)|
 
-#### Driver-Controlled
+### OpMode Examples
+
+<details><summary>
+
+#### Driver-Controlled (Iterative)
+</summary>
+
 ```java
 package org.firstinspires.ftc.teamcode.opModes;
 
@@ -64,11 +78,18 @@ public class <ClassName> extends TeleOpModeBase {
     }
 }
 ```
-#### Autonomous
+
+</details>
+
+<details><summary>
+
+#### Autonomous (Iterative)
+</summary>
+
 ```java
 package org.firstinspires.ftc.teamcode.opModes;
 
-import com.qualcomm.robotcore.eventloop.opmode.TeleOp;
+import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
 
 import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.AutonomousModeBase;
 
@@ -87,6 +108,48 @@ import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.AutonomousM
 @Autonomous(name="<OpMode name>", group="<OpMode group name>")
 public class <ClassName> extends AutonomousModeBase {
     // Declare class members here
+
+    @Override
+    public void setup() {
+        // Code to run once after `INIT` is pressed
+    }
+
+    @Override
+    public void every_tick() {
+        // Code to run in a loop after `PLAY` is pressed
+    }
+}
+```
+</details>
+
+<details><summary>
+
+#### Autonomous (Linear)
+</summary>
+
+```java
+package org.firstinspires.ftc.teamcode.opModes;
+
+import com.qualcomm.robotcore.eventloop.opmode.Autonomous;
+import com.qualcomm.robotcore.util.ElapsedTime;
+
+import org.firstinspires.ftc.teamcode.libs.brightonCollege.modeBases.AutonomousLinearModeBase;
+
+/**
+ * Description: [Fill in]
+ * Hardware:
+ *  [motor0] Unused
+ *  [motor1] Unused
+ *  [motor2] Unused
+ *  [motor3] Unused
+ *  [servo0] Unused
+ *  [servo1] Unused
+ *  [servo2] Unused
+ *  [servo3] Unused
+ */
+@Autonomous(name="<OpMode name>", group="<OpMode group name>")
+public class <ClassName> extends AutonomousLinearModeBase {
+    // Declare class members here
     private ElapsedTime runtime = new ElapsedTime();
 
 
@@ -98,13 +161,15 @@ public class <ClassName> extends AutonomousModeBase {
         runtime.reset();
         // Run until the driver presses STOP
         while (opModeIsActive()) {
-            // Code to run in a loop
-            telemetry.addData("Status", "Run Time: " + runtime.toString());
-            telemetry.update();
+        // Code to run in a loop
+        telemetry.addData("Status", "Run Time: " + runtime.toString());
+        telemetry.update();
         }
     }
 }
 ```
+
+</details>
 
 2. You're now ready to use the OpMode! Here are some vital classes from our library:
 * `Inputs.gamepad1` and `Inputs.gamepad2` - the [GamepadEx](https://docs.ftclib.org/ftclib/features/gamepad-extensions#gamepadex) classes for getting inputs from the driver. Please use gamepad1 most of the time. (Only works in Driver-Controlled)
