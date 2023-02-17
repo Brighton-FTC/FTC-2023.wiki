@@ -171,6 +171,8 @@ public class <ClassName> extends AutonomousLinearModeBase {
 
 </details>
 
+> Please click a heading to view the code.
+
 2. You're now ready to use the OpMode! Here are some vital classes from our library:
 * `Inputs.gamepad1` and `Inputs.gamepad2` - the [GamepadEx](https://docs.ftclib.org/ftclib/features/gamepad-extensions#gamepadex) classes for getting inputs from the driver. Please use gamepad1 most of the time. (Only works in Driver-Controlled)
 * `TelemetryContainer.getTelemetry()` - returns a [Telemetry](http://ftctechnh.github.io/ftc_app/doc/javadoc/org/firstinspires/ftc/robotcore/external/Telemetry.html) object used to print messages to the driver.
