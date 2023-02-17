@@ -1,4 +1,4 @@
-# 🤖 Brighton FTC Programmers' Wiki
+# 🤖 Brighton <abbr title="FIRST Tech Challenge">FTC</abbr> Programmers' Wiki
 
 > If you have a question, please mention it on Teams.
 
