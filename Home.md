@@ -2,6 +2,9 @@
 
 > If you have a question, please mention it on Teams.
 
+## Competition-Specific Advice
+### [🏆 28/03 FTC @ Shropshire](https://github.com/Brighton-FTC/FTC-2023/wiki/28-03-FTC-@-Shropshire)
+
 ## Everyday Resources
 ### [📃 Documentation](https://github.com/Brighton-FTC/FTC-2023/wiki/Documentation)
 
